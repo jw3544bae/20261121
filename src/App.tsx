@@ -37,36 +37,39 @@ function App() {
       <BGEffect />
       
       <div className="card-view">
-        {/* 공통 상단 영역: 커버, 본식 안내, 달력, 웨딩 촬영 사진 갤러리 */}
-        <LazyDiv className="card-group">
-          <Cover />
-          <Invitation />
-        </LazyDiv>
-
-        <LazyDiv className="card-group">
-          <Calendar />
-          <Gallery />
-        </LazyDiv>
-
         {isFriendsPage ? (
-          /* 1. 친구 전용 모임 안내 및 계좌 안내 (?to=friends 로 접속 시) */
+          /* 친구 전용 청첩장 (?to=friends 로 접속 시): Invitation 제거 및 한 블록씩 앞으로 당김 */
           <>
-            {/* 카드 그룹 1: 초대 편지 & 룸/참석 안내 (2단 구성) */}
             <LazyDiv className="card-group">
-              <FriendsInvitationMain />
-              <FriendsInvitationSub />
+              <Cover />
+              <Calendar />
             </LazyDiv>
 
-            {/* 카드 그룹 2: 마음 전하기 (단독 카드) */}
             <LazyDiv className="card-group">
+              <Gallery />
+              <FriendsInvitationMain />
+            </LazyDiv>
+
+            <LazyDiv className="card-group">
+              <FriendsInvitationSub />
               <FriendsDonation />
             </LazyDiv>
 
             <ShareButton />
           </>
         ) : isCompanyPage ? (
-          /* 2. 직장 동료 전용 (?to=company 로 접속 시, Location 제외) */
+          /* 직장 동료 전용 (?to=company 로 접속 시, Location 제외) */
           <>
+            <LazyDiv className="card-group">
+              <Cover />
+              <Invitation />
+            </LazyDiv>
+
+            <LazyDiv className="card-group">
+              <Calendar />
+              <Gallery />
+            </LazyDiv>
+
             <LazyDiv className="card-group">
               <Information />
             </LazyDiv>
@@ -74,9 +77,18 @@ function App() {
             <ShareButton />
           </>
         ) : (
-          /* 3. 일반 본식 청첩장 전체 화면 */
+          /* 일반 본식 청첩장 전체 화면 */
           <>
-            {/* 카드 그룹 3: 왼쪽 Location (지도+교통+식사 통합) & 오른쪽 Information (마음 전하기 & 참석의사) */}
+            <LazyDiv className="card-group">
+              <Cover />
+              <Invitation />
+            </LazyDiv>
+
+            <LazyDiv className="card-group">
+              <Calendar />
+              <Gallery />
+            </LazyDiv>
+
             <LazyDiv className="card-group">
               <Location />
               <Information />

@@ -18,7 +18,11 @@ export const FriendsInvitationMain = () => {
         <br /><br />
         양가 가족분들만 모시고 조용히 가족식을 올리게 되어,<br/>늘 곁에서 힘이 되어준 소중한 친구들을 모시고<br/> 따뜻한 밥 한 끼 대접하고자 자리를 마련했습니다.
         <br /><br />
-        <strong>"오랜만에 친구들끼리 모여 연말 송년회 한다"</strong> 생각하시고<br/> 가벼운 마음으로 편안하게 와주세요!
+        <strong>"오랜만에 친구들끼리 모여 연말 송년회 한다"</strong> 생각하시고<br/>
+        편안한 복장으로 가볍게 와주세요!<br/><br/>
+        별도의 행사 없이 저희가 자리마다 돌아다니며<br/>
+        인사 나누는 시간으로 채우려 합니다.<br/>
+        맛있는 식사하시면서 편하게 즐겨주시면 감사하겠습니다.
       </div>
 
       <div className="break" />
@@ -49,7 +53,7 @@ export const FriendsInvitationSub = () => {
           📍 룸 및 좌석 배정 안내
         </div>
         <div style={{ fontSize: "0.85rem", opacity: 0.75, marginBottom: "0.8rem" }}>
-          방문 시 본인의 그룹에 해당하는 룸으로 입장해 주세요.
+          각 테이블에 본인 이름이 적혀 있을 예정입니다.
         </div>
 
         {/* 그룹별 룸 안내 박스 */}
@@ -77,12 +81,11 @@ export const FriendsInvitationSub = () => {
                 whiteSpace: "nowrap",
               }}
             >
-              1번 룸
+              5번 룸
             </span>
             <div>
-              <strong>그룹 A, 그룹 B</strong>
               <div style={{ fontSize: "0.8rem", opacity: 0.7, marginTop: "0.1rem" }}>
-                (예: 고등학교 친구들, 대학 동기 모임 등)
+                신랑측 - 회사 동기, 중학교 친구<br/>신부측 - 지민이네
               </div>
             </div>
           </div>
@@ -99,12 +102,11 @@ export const FriendsInvitationSub = () => {
                 whiteSpace: "nowrap",
               }}
             >
-              2번 룸
+              11번 룸
             </span>
             <div>
-              <strong>그룹 C, 그룹 D</strong>
               <div style={{ fontSize: "0.8rem", opacity: 0.7, marginTop: "0.1rem" }}>
-                (예: 직장 동료, 동호회/동네 친구들 등)
+                신랑측 - 고등학교 친구<br/>신부측 - 중경 식구, 고등학교 친구
               </div>
             </div>
           </div>
@@ -147,10 +149,7 @@ export const FriendsInvitationSub = () => {
             opacity: 0.9,
           }}
         >
-          예약 룸 특성상 좌석 수가 지정되어 있어, 일정 변동이나 동행인이 생기신 경우 꼭 신랑·신부에게 연락 부탁드립니다!
-          <span style={{ fontSize: "0.75rem", opacity: 0.75, display: "block", marginTop: "0.3rem" }}>
-            쾌적한 식사를 위한 추가 좌석 예약 조정에 꼭 필요하니 너른 양해 부탁드립니다.
-          </span>
+          예약 룸 특성상 좌석 수가 지정되어 있어, <br/>지정 테이블에 앉아주세요.
         </div>
 
         {/* 신랑/신부에게 바로 연락하기 버튼 */}

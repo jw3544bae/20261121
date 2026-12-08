@@ -39,7 +39,7 @@ export const GALLERY_IMAGES = [
   image1,
   image2,
 
-  image3,
+  // image3,
   image4,
   image5,
 
@@ -51,23 +51,13 @@ export const GALLERY_IMAGES = [
   image9,
   image15,
 
-  image23,
-  image11,
+  // image23,
+  // image11,
   image21,
 
-  image12,
-  image18,
   image13,
 
   image17,
-  image14,
-  image10,
 
-  image19,
-  image22,
-  image26,
-  
-  image25,
-  image27,
-  image28,
+  image19
 ]
